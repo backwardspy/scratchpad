@@ -1,0 +1,16 @@
+[package]
+name = "scratchpad"
+version = "0.1.0"
+edition = "2024"
+
+[lints]
+clippy.all = "warn"
+clippy.pedantic = "warn"
+clippy.nursery = "warn"
+
+[dependencies]
+anyhow = "1.0.98"
+async-std = "1.13.1"
+global-hotkey = "0.7.0"
+iced = "0.13.1"
+winit = "0.30.12"
